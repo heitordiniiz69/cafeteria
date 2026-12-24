@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cafeteria do Heitor: cafés especiais, doces artesanais e momentos únicos.">
+  <title>Cafeteria do Heitor | Mais que café, uma experiência</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#inicio" class="logo">CAFETERIA <span>DO HEITOR</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      ☰
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Nossa história</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+      🛒 <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">CAFÉ • SABOR • EXPERIÊNCIA</span>
+        <h1>Seu momento especial começa com um <span>bom café.</span></h1>
+        <p>
+          Cafés selecionados, doces artesanais e um ambiente
+          feito para transformar pequenos momentos em grandes experiências.
+        </p>
+        <div class="hero-actions">
+          <a href="#cardapio" class="btn btn-primary">Conheça nosso cardápio</a>
+          <a href="#sobre" class="btn btn-outline">Nossa história</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85"
+          alt="Café especial servido em uma cafeteria"
+        >
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <span>☕</span>
+        <h3>Cafés especiais</h3>
+        <p>Grãos selecionados e preparo cuidadoso.</p>
+      </article>
+      <article>
+        <span>🥐</span>
+        <h3>Feito com carinho</h3>
+        <p>Produtos preparados para surpreender.</p>
+      </article>
+      <article>
+        <span>🤎</span>
+        <h3>Ambiente acolhedor</h3>
+        <p>Um espaço para relaxar e aproveitar.</p>
+      </article>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85"
+          alt="Interior aconchegante de uma cafeteria"
+        >
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">NOSSA HISTÓRIA</span>
+        <h2>Mais que uma cafeteria, um lugar para <span>se sentir bem.</span></h2>
+        <p>
+          A Cafeteria do Heitor nasceu da paixão pelo café e pela vontade
+          de criar momentos especiais. Acreditamos que uma boa experiência
+          começa nos detalhes: no aroma, no sabor e no atendimento.
+        </p>
+        <p>
+          Cada produto é pensado para tornar sua visita ainda mais especial.
+        </p>
+        <a href="#cardapio" class="text-link">Explore nosso cardápio →</a>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="cardapio">
+      <div class="section-heading">
+        <span class="eyebrow">SABORES ESPECIAIS</span>
+        <h2>Nosso cardápio</h2>
+        <p>Escolha seus favoritos e faça seu pedido.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="todos">Todos</button>
+        <button class="filter" data-category="cafes">Cafés</button>
+        <button class="filter" data-category="gelados">Gelados</button>
+        <button class="filter" data-category="doces">Doces</button>
+        <button class="filter" data-category="salgados">Salgados</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <section class="experience">
+      <div>
+        <span class="eyebrow">UMA PAUSA ESPECIAL</span>
+        <h2>O melhor da vida também acontece ao redor de uma xícara.</h2>
+        <p>Venha conhecer a experiência da Cafeteria do Heitor.</p>
+        <a href="#contato" class="btn btn-primary">Entre em contato</a>
+      </div>
+    </section>
+
+    <section class="testimonials section">
+      <div class="section-heading">
+        <span class="eyebrow">EXPERIÊNCIAS</span>
+        <h2>Momentos que merecem ser lembrados</h2>
+        <p>Um espaço para compartilhar boas experiências.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>“Um ambiente agradável para aproveitar um café e relaxar.”</p>
+          <strong>Cliente da cafeteria</strong>
+        </article>
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>“Uma ótima opção para encontrar amigos e aproveitar algo gostoso.”</p>
+          <strong>Cliente da cafeteria</strong>
+        </article>
+        <article class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>“Uma experiência aconchegante, com sabores especiais.”</p>
+          <strong>Cliente da cafeteria</strong>
+        </article>
+      </div>
+      <p class="disclaimer">Depoimentos ilustrativos para demonstração do site.</p>
+    </section>
+
+    <section class="contact section" id="contato">
+      <div class="section-heading">
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h2>Esperamos por você!</h2>
+        <p>Entre em contato ou faça seu pedido pelo WhatsApp.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span>📍</span>
+          <h3>Endereço</h3>
+          <p>Adicione aqui o endereço da cafeteria.</p>
+        </div>
+        <div class="contact-card">
+          <span>🕒</span>
+          <h3>Funcionamento</h3>
+          <p>Adicione aqui os dias e horários.</p>
+        </div>
+        <div class="contact-card">
+          <span>📱</span>
+          <h3>WhatsApp</h3>
+          <p>Faça seu pedido de forma rápida.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">CAFETERIA <span>DO HEITOR</span></a>
+    <p>Mais que café, uma experiência.</p>
+    <small>© <span id="year"></span> Cafeteria do Heitor. Todos os direitos reservados.</small>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <h2>Seu pedido</h2>
+      <button id="closeCart" aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Seu carrinho está vazio.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+
+      <label for="orderType">Forma de recebimento</label>
+      <select id="orderType">
+        <option value="Retirada no local">Retirada no local</option>
+        <option value="Entrega">Entrega</option>
+      </select>
+
+      <button class="btn btn-primary checkout-button" id="checkout">
+        Finalizar pelo WhatsApp
+      </button>
+    </div>
+  </aside>
+
+</body>
+</html>
